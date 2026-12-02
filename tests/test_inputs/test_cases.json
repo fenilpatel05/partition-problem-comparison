@@ -1,0 +1,126 @@
+{
+  "description": "Test inputs for comparing the three partition algorithms.",
+  "input_selection": "Three lists for each of six conditions, using different list sizes and value ranges.",
+  "conditions": [
+    {
+      "name": "small_n5",
+      "element_count": 5,
+      "minimum_value": 1,
+      "maximum_value": 100,
+      "cases": [
+        {
+          "id": "small_n5_1",
+          "numbers": [9, 11, 64, 3, 6]
+        },
+        {
+          "id": "small_n5_2",
+          "numbers": [35, 99, 69, 19, 96]
+        },
+        {
+          "id": "small_n5_3",
+          "numbers": [91, 93, 15, 81, 81]
+        }
+      ]
+    },
+    {
+      "name": "medium_n10",
+      "element_count": 10,
+      "minimum_value": 1,
+      "maximum_value": 100,
+      "cases": [
+        {
+          "id": "medium_n10_1",
+          "numbers": [83, 69, 100, 10, 78, 61, 82, 100, 75, 19]
+        },
+        {
+          "id": "medium_n10_2",
+          "numbers": [11, 23, 31, 66, 28, 92, 100, 61, 46, 45]
+        },
+        {
+          "id": "medium_n10_3",
+          "numbers": [97, 22, 24, 57, 88, 28, 9, 3, 77, 32]
+        }
+      ]
+    },
+    {
+      "name": "larger_n15",
+      "element_count": 15,
+      "minimum_value": 1,
+      "maximum_value": 100,
+      "cases": [
+        {
+          "id": "larger_n15_1",
+          "numbers": [92, 28, 96, 22, 41, 17, 36, 98, 73, 41, 45, 38, 83, 50, 22]
+        },
+        {
+          "id": "larger_n15_2",
+          "numbers": [2, 53, 76, 98, 75, 81, 78, 85, 25, 31, 41, 10, 83, 34, 26]
+        },
+        {
+          "id": "larger_n15_3",
+          "numbers": [7, 94, 28, 47, 97, 20, 37, 18, 100, 9, 7, 99, 56, 16, 45]
+        }
+      ]
+    },
+    {
+      "name": "largest_n20",
+      "element_count": 20,
+      "minimum_value": 1,
+      "maximum_value": 100,
+      "cases": [
+        {
+          "id": "largest_n20_1",
+          "numbers": [79, 73, 74, 51, 21, 90, 12, 62, 87, 97, 1, 2, 74, 89, 1, 73, 56, 92, 88, 91]
+        },
+        {
+          "id": "largest_n20_2",
+          "numbers": [14, 12, 91, 1, 31, 59, 38, 59, 59, 21, 63, 56, 76, 79, 84, 8, 43, 49, 28, 3]
+        },
+        {
+          "id": "largest_n20_3",
+          "numbers": [72, 77, 59, 27, 15, 79, 67, 69, 74, 18, 18, 29, 2, 86, 13, 63, 45, 5, 92, 73]
+        }
+      ]
+    },
+    {
+      "name": "medium_values_n10",
+      "element_count": 10,
+      "minimum_value": 1,
+      "maximum_value": 10000,
+      "cases": [
+        {
+          "id": "medium_values_n10_1",
+          "numbers": [5028, 6269, 5261, 6693, 9291, 2442, 3840, 942, 1154, 7692]
+        },
+        {
+          "id": "medium_values_n10_2",
+          "numbers": [4374, 5089, 834, 4802, 1730, 1367, 2643, 8360, 640, 7095]
+        },
+        {
+          "id": "medium_values_n10_3",
+          "numbers": [882, 3898, 5771, 3358, 3279, 796, 2796, 4719, 4929, 2801]
+        }
+      ]
+    },
+    {
+      "name": "large_values_n10",
+      "element_count": 10,
+      "minimum_value": 1,
+      "maximum_value": 100000000,
+      "cases": [
+        {
+          "id": "large_values_n10_1",
+          "numbers": [86982611, 43627191, 72149371, 44946633, 24733628, 41664787, 62508361, 6961722, 39599937, 68209470]
+        },
+        {
+          "id": "large_values_n10_2",
+          "numbers": [21847986, 55167943, 96640730, 19790414, 84379551, 30103816, 90946080, 3659102, 18283294, 50429640]
+        },
+        {
+          "id": "large_values_n10_3",
+          "numbers": [67121756, 62448624, 23723915, 19976425, 50563824, 95618809, 23559613, 1999534, 61585864, 30640062]
+        }
+      ]
+    }
+  ]
+}
