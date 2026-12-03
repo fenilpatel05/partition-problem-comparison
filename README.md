@@ -16,7 +16,9 @@ There are up to 2^n assignments for n numbers. Since each assignment processes a
 
 
 Genetic Algorithm
-?????
+Our Genetic Algorithm splits the groups randomly into a population of size equal to the element count, then repeatedly finds the best datasets in the current gen and mutates them until either 500 generations have passed or any exact partition has been found.
+
+The minimum runtime is equal to the size of the dataset being run, and the maximum time is equal to the time it takes to run 500 generations, effectively O(n^3). However, the exact range is not always found. The current iteration accepts any number of inputs because its max runtime is polynomial.
 
 Dynamic Programming
 ?????
