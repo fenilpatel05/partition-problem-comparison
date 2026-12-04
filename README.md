@@ -21,7 +21,9 @@ Our Genetic Algorithm splits the groups randomly into a population of size equal
 The minimum runtime is equal to the size of the dataset being run, and the maximum time is equal to the time it takes to run 500 generations, effectively O(n^3). However, the exact range is not always found. The current iteration accepts any number of inputs because its max runtime is polynomial.
 
 Dynamic Programming
-?????
+Our dynamic programming algorithm tracks possible subset sums up to half of the total sum. It selects the closest possible sum to minimize the difference between the two groups and guarantees an optimal solution.
+
+The worst-case time complexity is O(n × S), and the space complexity is O(S), where n is the number of elements and S is the total sum. The implementation uses a dictionary to store reachable sums instead of a large array.
 
 Current Results and Comparison Plan
 ????
