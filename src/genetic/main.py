@@ -92,7 +92,7 @@ def genetic_partition(
 
     subset_a = [num for bit, num in zip(best_chromosome, numbers) if bit == 0]
     subset_b = [num for bit, num in zip(best_chromosome, numbers) if bit == 1]
-    return subset_a, subset_b, best_diff
+    return subset_a, subset_b, best_diff, (gen+1)
 
 
 
@@ -100,7 +100,7 @@ if __name__ == "__main__":
     for dataset in datasets:
         for item in dataset["cases"]:
             start = time.perf_counter()
-            group1, group2, difference = genetic_partition(item["numbers"], dataset["element_count"])
+            group1, group2, difference, generations = genetic_partition(item["numbers"], dataset["element_count"])
             end = time.perf_counter()
             execution_time = (end - start) * 1000
             print("Group 1:", group1)
@@ -108,7 +108,8 @@ if __name__ == "__main__":
             print("Group 1 sum:", sum(group1))
             print("Group 2 sum:", sum(group2))
             print("Difference:", difference)
-            print("Execution time:", execution_time, "milliseconds")
+            print("Generations:", generations)
+            print("Execution time:", execution_time, "milliseconds\n")
 
 
 
