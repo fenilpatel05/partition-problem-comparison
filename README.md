@@ -26,7 +26,7 @@ Our dynamic programming algorithm tracks possible subset sums up to half of the 
 The worst-case time complexity is O(n × S), and the space complexity is O(S), where n is the number of elements and S is the total sum. The implementation uses a dictionary to store reachable sums instead of a large array.
 
 Current Results and Comparison Plan
-????
+All algorithms were run on an MSI Windows 11 machine, with an Intel(R) Core(TM) Ultra 9 185H processor and 32 GB RAM.  We tested the algorithms with 6 different tests. 4 of them were testing input size while the other 2 were testing larger numerical magnitudes. For each test, we had 3 different sets for a total of 18 data set. The brute force and dynamic algorithms were run 3 times per data set, while the genetic algorithm was run 30 times per data set to get an average. For each trial, we recorded the best partitions, their sums, the difference of said sums, how many partitions were checked(brute force and dynamic), generations(genetic), and runtime in milliseconds.
 
 Requirements
 - Python 3 for the current brute-force solver and test script.
